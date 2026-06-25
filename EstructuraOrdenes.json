@@ -1,0 +1,18 @@
+{
+  "ordenes": [
+    {
+      "id": 1,
+      "cliente": "Juan Perez",
+      "destino": "Buenos Aires",
+      "fecha": "2026-06-20",
+      "estado": "Confirmada"
+    },
+    {
+      "id": 2,
+      "cliente": "Maria Gonzalez",
+      "destino": "Santiago",
+      "fecha": "2026-06-25",
+      "estado": "Pendiente"
+    }
+  ]
+}
